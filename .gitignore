@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# JavaScript and build outputs
+node_modules/
+.next/
+build/
+dist/
+coverage/
+
+# Secrets and local state
+.env
+.env.*
+!.env.example
+.local-data/
+*.log
+*.cache
+
+# Private runtime inputs and outputs
+data/customers/*
+!data/customers/README.md
+runs/*
+!runs/README.md
+hillink/handover/data/
+hillink/timeline/**/runs/
+hillink/timeline/**/*_artifacts/
+*.gz
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp

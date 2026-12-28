@@ -1,0 +1,12 @@
+{
+  "version": "public-no-event-inputs-v1",
+  "events": [
+    {
+      "id": "none",
+      "label": "행사 없음",
+      "description": "공개본에는 행사별 일정·조건·가격 자료가 포함되지 않습니다.",
+      "enabled": true,
+      "event": false
+    }
+  ]
+}

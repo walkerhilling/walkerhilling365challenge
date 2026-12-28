@@ -1,0 +1,4 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm'),path=require('path');
+const read=n=>fs.readFileSync(path.join(__dirname,'../static',n),'utf8');
+test('public display registry exposes no customer identity or legacy alias mappings',()=>{const c={window:{}};vm.createContext(c);vm.runInContext(read('display_registry.js'),c);const d=c.window.HL_DISPLAY;assert.deepEqual(Object.keys(d.entries),[]);assert.deepEqual(Object.keys(d.legacy_entries),[]);});
+test('Grand outdoor approach uses front entrance; indoor passage stays indoor',()=>{const c={document:{createElement:()=>({}),head:{appendChild(){}}}};vm.createContext(c);vm.runInContext(read('map.js'),c);const r=c.route('HOTEL_GATE','GRAND_LOBBY');assert.equal(r.nodes.at(-1),'gfront');assert.ok(!r.nodes.includes('w0'));assert.equal(c.route('GRAND_LOBBY','LE_PASSAGE').internal,true);assert.equal(c.route('GRAND_LOBBY','PIZZA_HILL').nodes[0],'gfront');});

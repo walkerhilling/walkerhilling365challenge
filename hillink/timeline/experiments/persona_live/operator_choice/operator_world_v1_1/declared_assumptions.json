@@ -1,0 +1,896 @@
+{
+ "version": "DECLARED_ASSUMPTIONS_V1",
+ "note": "Simulator settings catalog. Runtime values are read from entries.",
+ "entries": [
+  {
+   "id": "EFFORT",
+   "kind": "VALUE",
+   "value": {
+    "pool": 1.0,
+    "POOL": 1.0,
+    "fitness": 1.0,
+    "sauna": 0.2,
+    "SAUNA": 0.2,
+    "footbath": 0.1,
+    "night_footbath": 0.1,
+    "SKYARD": 0.1,
+    "SKYARD_NIGHT": 0.1,
+    "forest_walk": 0.7,
+    "FOREST_WALK": 0.7,
+    "garden_walk": 0.6,
+    "night_walk": 0.6,
+    "tennez": 0.6,
+    "riverpark": 0.8,
+    "theatre": 0.5,
+    "room_rest": -1.5,
+    "ROOM_REST": -1.5,
+    "room_bath": -1.5,
+    "room_nap": -1.5,
+    "library": -0.8,
+    "unpack": -0.5,
+    "idle": -1.0,
+    "wait": 0.0,
+    "sleep": -3.0,
+    "wake": 0.0
+   },
+   "unit": "피로/시간",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "EFFORT_DOMAIN",
+   "kind": "VALUE",
+   "value": {
+    "식사": 0.3,
+    "카페": 0.1,
+    "바": 0.2,
+    "체류": 0.4,
+    "대기": 0.0,
+    "포기": 0.0,
+    "휴식": -1.0,
+    "객실 휴식": -1.5
+   },
+   "unit": "피로/시간",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CHECKOUT_BY",
+   "kind": "VALUE",
+   "value": "11:00",
+   "unit": "HH:MM",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "ENGINE_ADULT",
+   "kind": "VALUE",
+   "value": [
+    "SAUNA"
+   ],
+   "unit": "엔진 상품 ID",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "ARRIVAL_CHECKIN_EARLY",
+   "kind": "VALUE",
+   "value": "13:30",
+   "unit": "HH:MM",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "ARRIVAL_CHECKIN",
+   "kind": "VALUE",
+   "value": "14:30",
+   "unit": "HH:MM",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "ARRIVAL_VISIT_LUNCH",
+   "kind": "VALUE",
+   "value": "11:30",
+   "unit": "HH:MM",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "ARRIVAL_VISIT",
+   "kind": "VALUE",
+   "value": "15:00",
+   "unit": "HH:MM",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "DAY_END_MODEL_STAY",
+   "kind": "VALUE",
+   "value": "24:00",
+   "unit": "HH:MM",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "DAY_END_DEFAULT",
+   "kind": "VALUE",
+   "value": "23:00",
+   "unit": "HH:MM",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "VISIT_DEFAULT_CHECKIN",
+   "kind": "VALUE",
+   "value": "15:30",
+   "unit": "HH:MM",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "WAKE_DEFAULT",
+   "kind": "VALUE",
+   "value": "07:30",
+   "unit": "HH:MM",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "WAKE_LATE",
+   "kind": "VALUE",
+   "value": "08:30",
+   "unit": "HH:MM",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "POST_CHECKOUT_END_DEFAULT",
+   "kind": "VALUE",
+   "value": "14:00",
+   "unit": "HH:MM",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "POST_CHECKOUT_END_LINGER",
+   "kind": "VALUE",
+   "value": "15:30",
+   "unit": "HH:MM",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "TRAVEL_MINUTES",
+   "kind": "VALUE",
+   "value": {
+    "same_building": 3,
+    "default": 10,
+    "pairs": [
+     [
+      "VISTA",
+      "GRAND",
+      6
+     ],
+     [
+      "VISTA",
+      "DOUGLAS",
+      12
+     ],
+     [
+      "VISTA",
+      "PIZZA",
+      14
+     ],
+     [
+      "VISTA",
+      "MYONG",
+      12
+     ],
+     [
+      "VISTA",
+      "FOREST",
+      14
+     ],
+     [
+      "VISTA",
+      "RIVER",
+      8
+     ],
+     [
+      "VISTA",
+      "THEATRE",
+      5
+     ],
+     [
+      "VISTA",
+      "GATE",
+      8
+     ],
+     [
+      "GRAND",
+      "DOUGLAS",
+      8
+     ],
+     [
+      "GRAND",
+      "PIZZA",
+      12
+     ],
+     [
+      "GRAND",
+      "MYONG",
+      12
+     ],
+     [
+      "GRAND",
+      "FOREST",
+      10
+     ],
+     [
+      "GRAND",
+      "RIVER",
+      8
+     ],
+     [
+      "GRAND",
+      "THEATRE",
+      5
+     ],
+     [
+      "GRAND",
+      "GATE",
+      10
+     ],
+     [
+      "DOUGLAS",
+      "PIZZA",
+      8
+     ],
+     [
+      "DOUGLAS",
+      "MYONG",
+      14
+     ],
+     [
+      "DOUGLAS",
+      "FOREST",
+      8
+     ],
+     [
+      "DOUGLAS",
+      "RIVER",
+      14
+     ],
+     [
+      "DOUGLAS",
+      "THEATRE",
+      12
+     ],
+     [
+      "DOUGLAS",
+      "GATE",
+      16
+     ],
+     [
+      "PIZZA",
+      "MYONG",
+      8
+     ],
+     [
+      "PIZZA",
+      "FOREST",
+      16
+     ],
+     [
+      "PIZZA",
+      "RIVER",
+      18
+     ],
+     [
+      "PIZZA",
+      "THEATRE",
+      14
+     ],
+     [
+      "PIZZA",
+      "GATE",
+      12
+     ],
+     [
+      "MYONG",
+      "FOREST",
+      18
+     ],
+     [
+      "MYONG",
+      "RIVER",
+      16
+     ],
+     [
+      "MYONG",
+      "THEATRE",
+      12
+     ],
+     [
+      "MYONG",
+      "GATE",
+      8
+     ],
+     [
+      "FOREST",
+      "RIVER",
+      10
+     ],
+     [
+      "FOREST",
+      "THEATRE",
+      12
+     ],
+     [
+      "FOREST",
+      "GATE",
+      18
+     ],
+     [
+      "RIVER",
+      "THEATRE",
+      6
+     ],
+     [
+      "RIVER",
+      "GATE",
+      12
+     ],
+     [
+      "THEATRE",
+      "GATE",
+      8
+     ],
+     [
+      "GOLF",
+      "GRAND",
+      18
+     ],
+     [
+      "GOLF",
+      "VISTA",
+      18
+     ],
+     [
+      "GOLF",
+      "DOUGLAS",
+      26
+     ],
+     [
+      "GOLF",
+      "PIZZA",
+      30
+     ],
+     [
+      "GOLF",
+      "MYONG",
+      30
+     ],
+     [
+      "GOLF",
+      "FOREST",
+      28
+     ],
+     [
+      "GOLF",
+      "RIVER",
+      26
+     ],
+     [
+      "GOLF",
+      "THEATRE",
+      23
+     ],
+     [
+      "GOLF",
+      "GATE",
+      26
+     ]
+    ]
+   },
+   "unit": "분. pairs는 [건물, 건물, 분](순서 무관), 건물은 stay_planner.BLDG_OF의 값",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "PROFILE_FACT_NEGATION_V18",
+   "kind": "VALUE",
+   "value": "생략|실패|cancel|skip|decline|(?<!마)지 ?않|(?<!마)지 ?못|(?<!연)못 ?\\S*(다|고|서)\\b|안 \\S+(다|고|(?<!에)서)\\b",
+   "unit": "정규식(기존 부정 표현 NEG_BASE에 더하는 대안)",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "PROFILE_LINGER_IMMEDIATE_DEPARTURE_EXCLUDED",
+   "kind": "VALUE",
+   "value": "퇴실 ?(뒤|후)(?!에? ?(바로|곧바로|곧장|즉시))|체크아웃 ?(뒤|후)(?!에? ?(바로|곧바로|곧장|즉시))|late_checkout|레이트 ?체크아웃",
+   "unit": "정규식(활동 코드 linger의 V18 판정식)",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "REST_LIMIT_FORMULA",
+   "kind": "VALUE",
+   "value": {
+    "base": 3.4,
+    "rest_need": 1.4,
+    "warm_rest": 0.6,
+    "active": 0.5
+   },
+   "unit": "계수",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "MEAL_RECENT_MIN",
+   "kind": "VALUE",
+   "value": 90,
+   "unit": "분",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "SAME_VENUE_MEAL_GAP_MIN",
+   "kind": "VALUE",
+   "value": 240,
+   "unit": "분",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CHECKIN_TIME",
+   "kind": "VALUE",
+   "value": "15:00",
+   "unit": "HH:MM",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "MAX_DECISIONS_PER_DAY",
+   "kind": "VALUE",
+   "value": 90,
+   "unit": "회",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "RETURN_BUFFER_MIN",
+   "kind": "VALUE",
+   "value": 15,
+   "unit": "분",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "MEAL_WAIT_MAX_MIN",
+   "kind": "VALUE",
+   "value": 90,
+   "unit": "분",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "TIRED_RATIO",
+   "kind": "VALUE",
+   "value": 0.8,
+   "unit": "비율",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CHECKIN_MINUTES",
+   "kind": "VALUE",
+   "value": 20,
+   "unit": "분",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "UNPACK_MINUTES",
+   "kind": "VALUE",
+   "value": 35,
+   "unit": "분",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "HUNGER_FEASIBILITY_REFERENCE",
+   "kind": "VALUE",
+   "value": 1,
+   "unit": "허기 수치",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "HUNGER_NOT_RAISED_BY_TIME",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "WAIT_AT_CURRENT_PLACE",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "THEATRE_LAST_ENTRY",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "DOUGLAS_LOUNGE_MAX_PARTY",
+   "kind": "VALUE",
+   "value": 3,
+   "unit": "명",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "TENNIS_MAX_PARTY",
+   "kind": "VALUE",
+   "value": 6,
+   "unit": "명",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "VISTA_POOL_EXTRA_FEE_KRW",
+   "kind": "VALUE",
+   "value": 20000,
+   "unit": "원",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "ACTIVITY_DURATION_MIN",
+   "kind": "VALUE",
+   "value": {
+    "unpack": 35,
+    "room_rest": 60,
+    "room_nap": 75,
+    "room_bath": 50,
+    "room_snack": 40,
+    "pool": 75,
+    "sauna": 55,
+    "fitness": 45,
+    "footbath": 45,
+    "night_footbath": 40,
+    "forest_walk": 50,
+    "garden_walk": 40,
+    "riverpark": 50,
+    "tennez": 35,
+    "cafe": 40,
+    "bakery": 25,
+    "lounge": 50,
+    "library": 45,
+    "theatre": 70,
+    "lunch_ondal": 70,
+    "lunch_geumryong": 70,
+    "lunch_myongwol": 70,
+    "lunch_moegi": 65,
+    "lunch_pizzahill": 70,
+    "lunch_bakery": 35,
+    "lunch_cafe": 45,
+    "lunch_room": 40,
+    "lunch_skip": 30,
+    "lunch_outside": 90,
+    "luxbar": 60,
+    "night_walk": 35,
+    "room_night": 90,
+    "checkin": 20,
+    "checkout": 20,
+    "wake": 40,
+    "pack": 30,
+    "arrive": 15,
+    "leave": 15,
+    "sleep": 60
+   },
+   "unit": "분",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "DEFAULT_WEATHER",
+   "kind": "VALUE",
+   "value": "clear",
+   "unit": "날씨",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "HOLDOUT_EVENT_MODE_NONE",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "NO_WINDOW_DATA_TREATED_AS_CLOSED",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "PERSONA_INPUT_IS_REVIEW_FACTS",
+   "kind": "SCOPE_DECLARATION",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "TEAM_ANALYSIS_NOT_IN_JUDGMENT_INPUT",
+   "kind": "SCOPE_DECLARATION",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "SAME_PATH_FOR_VALIDATION_AND_SCENARIO",
+   "kind": "SCOPE_DECLARATION",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "RESERVATION_REQUIRED",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "SAME_DAY_AVAILABILITY",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "NO_CAPACITY_OR_CROWDING",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "MEAL_PERIODS",
+   "kind": "VALUE",
+   "value": [
+    [
+     "breakfast",
+     360,
+     600
+    ],
+    [
+     "lunch",
+     600,
+     960
+    ],
+    [
+     "dinner",
+     960,
+     1440
+    ]
+   ],
+   "unit": "분(0시 기준, [시작, 끝))",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "LATE_LUNCH_UNTIL",
+   "kind": "VALUE",
+   "value": 1050,
+   "unit": "분(0시 기준)",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "MEAL_SLOT_RULE",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "DINNER_SKIP_OFFER",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CLUB_LOUNGE_RESTRICTED_CHILD_BANDS",
+   "kind": "VALUE",
+   "value": [
+    "under_36_months",
+    "preschool",
+    "elementary"
+   ],
+   "unit": "child_age_band",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CLUB_LOUNGE_CHILD_HAPPY_HOUR",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CLUB_LOUNGE_IS_ACTIVITY",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CATALOG_OVERLAY_CORRECTIONS",
+   "kind": "RULE",
+   "status": "FACT"
+  },
+  {
+   "id": "CLUB_BREAKFAST_BASE_PERSONS",
+   "kind": "VALUE",
+   "value": 2,
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CLUB_BREAKFAST_MAX_EXTRA",
+   "kind": "VALUE",
+   "value": 2,
+   "status": "FACT"
+  },
+  {
+   "id": "CLUB_BREAKFAST_RULE",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "BREAKFAST_INCLUDED_DEFAULT",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "ADULT_ONLY_PARTY_NOT_SPLIT",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "MINOR_BANDS_WITHOUT_COMPOSITION",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "ONDAL_LAST_ORDER",
+   "kind": "VALUE",
+   "value": {
+    "weekday": {
+     "lunch": 870,
+     "dinner": 1230
+    },
+    "weekend": {
+     "lunch": 840,
+     "dinner": 1200
+    }
+   },
+   "status": "FACT"
+  },
+  {
+   "id": "GEUMRYONG_LAST_ORDER_UNKNOWN",
+   "kind": "RULE",
+   "status": "UNKNOWN"
+  },
+  {
+   "id": "GEUMRYONG_WEEKEND_HOLIDAY_DINNER_COURSE_ONLY",
+   "kind": "RULE",
+   "status": "FACT"
+  },
+  {
+   "id": "GEUMRYONG_COURSE_SKUS",
+   "kind": "VALUE",
+   "value": [
+    "HC-MENU-132",
+    "HC-MENU-133",
+    "HC-MENU-134",
+    "HC-MENU-135",
+    "HC-MENU-136",
+    "HC-MENU-137",
+    "HC-MENU-138",
+    "HC-MENU-139",
+    "HC-MENU-140",
+    "HC-WINTER-GEUM"
+   ],
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "GRAND_FACILITY_REGULAR_CLOSURE",
+   "kind": "RULE",
+   "status": "UNKNOWN"
+  },
+  {
+   "id": "CLUB_LOUNGE_MIN_STAY_MIN",
+   "kind": "VALUE",
+   "value": 30,
+   "unit": "min",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "SKYARD_ACCESS_TABLE_MISMATCH",
+   "kind": "RULE",
+   "status": "UNKNOWN"
+  },
+  {
+   "id": "ROOM_BATH_ALL_ROOMS",
+   "kind": "RULE",
+   "status": "FACT"
+  },
+  {
+   "id": "PARTY_COMPOSITION_WHEN_OPERATOR_UNDECLARED",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "SOMEWHAT_TIRED_RATIO",
+   "kind": "VALUE",
+   "value": 0.4,
+   "unit": "비율",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "OUTSIDE_OPTIONS",
+   "kind": "VALUE",
+   "value": {
+    "outside_dinner": {
+     "minutes": 90,
+     "gate_round_trip_min": 20,
+     "window": [
+      1020,
+      1440
+     ]
+    },
+    "outside_walk_hangang": {
+     "minutes": 60,
+     "gate_round_trip_min": 15,
+     "window": [
+      300,
+      1440
+     ]
+    },
+    "outside_walk_achasan": {
+     "minutes": 120,
+     "gate_round_trip_min": 15,
+     "window": [
+      360,
+      1080
+     ]
+    }
+   },
+   "unit": "분, window는 분(0시 기준, [정문을 나서는 시각 하한, 정문에 돌아오는 시각 상한])",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "OUTSIDE_HOTEL_OPTIONS",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "MEALS_RESOLVED_BEFORE_ARRIVAL",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CUSTOMER_BELIEF_PUBLIC_PRICE_VALID",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CUSTOMER_BELIEF_ADULT_FARE",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CUSTOMER_BELIEF_PREMIUM_SPEND",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CUSTOMER_BELIEF_TRAVEL_TIME_APPROXIMATE",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CUSTOMER_BELIEF_VISIT_PURPOSE_NOT_GIVEN",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "KIDS_ART_CLASS",
+   "kind": "RULE",
+   "status": "FACT"
+  },
+  {
+   "id": "FACT_CONFIDENCE_RECORD_ONLY",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "JUDGMENT_ORDER_AMOUNT_DISPLAY_V18",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "V18_DECISION_RECORD_IS_SENT_COPY_PROJECTION",
+   "kind": "RULE",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CHILD_BANDS_AGED_6_TO_10",
+   "kind": "VALUE",
+   "value": [
+    "preschool_upper",
+    "elementary_lower"
+   ],
+   "unit": "child_age_band 목록",
+   "status": "ASSUMPTION"
+  },
+  {
+   "id": "CHILD_BANDS_AGED_6_OR_OLDER",
+   "kind": "VALUE",
+   "value": [
+    "preschool_upper",
+    "elementary",
+    "elementary_lower",
+    "elementary_upper",
+    "secondary"
+   ],
+   "unit": "child_age_band 목록",
+   "status": "ASSUMPTION"
+  }
+ ]
+}
